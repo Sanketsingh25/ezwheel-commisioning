@@ -109,4 +109,3 @@ The configured SLS and SDI zones corresponds to the following geometry:
 
 ![Protection zones](figs/idec-6.png)
 
-## Usage

@@ -209,7 +209,7 @@ These values are set in `def main(argv):` of each script.
 | Parameter | Description | SWD_Left | SWD_Right |
 |-----------|-------------|----------|-----------|
 | `instance_id` | Instance name | `"swd_left"` | `"swd_right"` |
-| `node_id` | CANopen Node ID | `0x4` | `5` |
+| `node_id` | CANopen Node ID | `0x4` | `0x5` |
 | `polarity` | Velocity demand / motor revolution increments are multiplied by -1 if `True` | `True` | `False` |
 | `vl_acc_delta_speed` | Acceleration speed | `1500` | `1500` |
 | `vl_dec_delta_speed` | Deceleration speed | `1500` | `1500` |
